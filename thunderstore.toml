@@ -4,14 +4,14 @@ schemaVersion = "0.0.1"
 [package]
 namespace = "Conductor"
 name = "MoreBosses_Reloaded"
-versionNumber = "0.3.0"
-description = "Mod with new Boss variants"
+versionNumber = "0.3.1"
+description = "Mod with new Boss variants for the various Monster Train 2 major flying bosses. Also as an example mod on how to create new Scenarios and enemies."
 websiteUrl = "https://github.com/Monster-Train-2-Modding-Group/MoreBosses-Reloaded"
 containsNsfwContent = false
 
 [package.dependencies]
 BepInEx-BepInExPack = "5.4.2100"
-MT2-Trainworks_Reloaded = "0.7.2"
+MT2-Trainworks_Reloaded = "0.8.6"
 
 [build]
 icon = "./icon.png"
@@ -26,4 +26,5 @@ target = ""
 repository = "https://thunderstore.io"
 communities = [ "monster-train-2" ]
 
-
+[publish.categories]
+monster-train-2 = ["mods", "battles"]
